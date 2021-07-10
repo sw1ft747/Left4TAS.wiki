@@ -25,6 +25,8 @@ See callbacks page [here](https://github.com/r47t/Left4TAS/wiki/Callbacks)
 
 ## Loading plugin
 
+The binary file is Valve Server Plugin that can be loaded freerly in the game (it's recommended to use `-insecure` launch option, because game won't let you load the plugin)
+
 There're two ways to load the plugin:
 1. Using the console command plugin_load <path>. Place the file in ***Left 4 Dead 2/left4dead2/*** folder and type in console the following: **plugin_load left4tas**, or you can place that command in **autoexec.cfg** config for auto execution
 
