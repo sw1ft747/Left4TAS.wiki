@@ -2,6 +2,8 @@
 
 All modules and various tools are described here
 
+And some stuff also
+
 
 ## Modules
 
@@ -34,3 +36,7 @@ There're two ways to load the plugin:
 }
 ```
 After that place file in ***Left 4 Dead 2/left4dead2/addons/*** folder and the plugin in ***Left 4 Dead 2/left4dead2/*** folder
+
+## Example
+
+In the project files you can see `checkout` folder, it contains tests for some maps. You can look at scripts/configs I wrote and use it
