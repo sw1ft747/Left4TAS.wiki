@@ -40,3 +40,5 @@ After that place file in ***Left 4 Dead 2/left4dead2/addons/*** folder and the p
 ## Example
 
 In the project files you can see `checkout` folder, it contains tests for some maps. You can look at scripts/configs I wrote and use it
+
+In file tas_load_plugin.cfg contained 2 binds: first to start script, second to stop all actions
