@@ -1,13 +1,9 @@
-### Left4TAS Wiki
-
-***
+## Left4TAS Wiki
 
 All modules and various tools are described here
 
 
-### Modules
-
-***
+## Modules
 
 > [Client](https://github.com/r47t/Left4TAS/wiki/Client)
 
@@ -21,15 +17,11 @@ All modules and various tools are described here
 
 > [VSTDLib](https://github.com/r47t/Left4TAS/wiki/VSTDLib)
 
-### Callbacks
-
-***
+## Callbacks
 
 See callbacks page [here](https://github.com/r47t/Left4TAS/wiki/Callbacks)
 
-### Loading plugin
-
-***
+## Loading plugin
 
 There're two ways to load the plugin:
 1. Using the console command plugin_load <path>. Place the file in ***Left 4 Dead 2/left4dead2/*** folder and type in console the following: **plugin_load left4tas**, or you can place that command in **autoexec.cfg** config for auto execution
