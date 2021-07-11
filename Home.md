@@ -28,9 +28,9 @@ See callbacks page [here](https://github.com/r47t/Left4TAS/wiki/Callbacks)
 The binary file is Valve Server Plugin that can be loaded freerly in the game (it's recommended to use `-insecure` launch option, because game won't let you load the plugin)
 
 There're two ways to load the plugin:
-1. Using the console command plugin_load <path>. Place the file in ***Left 4 Dead 2/left4dead2/*** folder and type in console the following: **plugin_load left4tas**, or you can place that command in **autoexec.cfg** config for auto execution
+1. Using the console command `plugin_load <path>`. Place the file in ***Left 4 Dead 2/left4dead2/*** folder and type in console the following: `plugin_load left4tas`, or you can place that command in **autoexec.cfg** config for auto execution, also you can use it in launch options: `+plugin load <path>`
 
-2. Using the special file extension **.vdf**. Create the file with extension *.vdf* (name doesn't matter), open it and place the text below:
+2. Using the special file extension `.vdf`. Create the file with extension *.vdf* (name doesn't matter), open it and place the text below:
 ```
 "Left4TAS"
 {
