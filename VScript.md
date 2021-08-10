@@ -6,6 +6,8 @@ Using methods from the class you call native C++ functions in the plugin
 ## Methods of script class CLeft4TAS
 Method | Signature | Description
 --- | --- | ---
+ServerCommand | void ServerCommand(string sCommand) | Immediately execute a server command (add symbol `\n` at the end of command!!)
+ClientCommand | void ClientCommand(int nPlayerIndex, string sCommand) | Send a command to client
 StartTimer | void StartTimer() | Start the timer
 StopTimer | void StopTimer() | Stop the timer
 ResetTimer | void ResetTimer() | Reset the timer
@@ -25,6 +27,7 @@ CreateFakeClient | int CreateFakeClient() | Create a fake client
 CreateFakeClientNamed | int CreateFakeClientNamed(string name) | Create a fake client with a given name
 CreateFakeClientTeam | int CreateFakeClientTeam(int team) | Create a fake client and change team to the chosen one (team: 1 - observer, 2 - survivors, 3 - infected)
 CreateFakeClientNamedTeam | int CreateFakeClientNamedTeam(string name, int team) | Create a fake client with a given name and change team to the chosen one
+GetCurrentMap | string GetCurrentMap() | Get map name
 GetVersion | string GetVersion() | Get current version of Left4TAS
 
 ## Example
